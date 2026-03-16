@@ -11,7 +11,7 @@
 
 const pantalla = document.getElementById("pantalla");
 
-while (true) {
+while (confirm("¿Queres ingresar un nuevo DNI?")) {
 
   let dni = prompt("Ingresa tu número de DNI");
 
@@ -21,14 +21,14 @@ while (true) {
 
   if (isNaN(dni)) {
     alert("Debes ingresar un número");
-    continue;
+
   }
 
   dni = Number(dni);
 
   if (dni < 0 || dni > 99999999) {
     alert("Número incorrecto");
-    continue;
+
   }
 
   let resto = dni % 23;
