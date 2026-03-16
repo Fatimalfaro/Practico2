@@ -104,6 +104,9 @@ while (confirm("¿Queres ingresar un nuevo DNI?")) {
     case 22:
       letra = "E";
       break;
+    default:
+      alert("Valor fuera de rango");
+      break;
   }
 
   pantalla.innerHTML = `El DNI ${dni} tiene la letra ${letra}`;
